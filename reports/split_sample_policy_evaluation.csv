@@ -1,0 +1,3 @@
+Sample,Model,Targeting fraction,Estimated incremental conversions,Estimated net contribution
+Policy selection,T-Learner,0.8,651.0885262548205,2455.2926312741024
+Policy evaluation,T-Learner,0.8,558.0572674588882,1990.136337294441

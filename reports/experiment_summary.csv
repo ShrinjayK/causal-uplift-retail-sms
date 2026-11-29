@@ -1,0 +1,11 @@
+metric,value
+Control conversion rate,60.3280%
+Treatment conversion rate,63.6511%
+Absolute treatment effect (pp),3.3231
+95% CI lower bound (pp),2.8979
+95% CI upper bound (pp),3.7483
+Relative conversion lift,5.51%
+Z-statistic,15.3093
+P-value,6.623e-53
+Maximum absolute numerical SMD,0.0088
+Gender balance p-value,0.7734

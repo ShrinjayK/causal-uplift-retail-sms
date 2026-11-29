@@ -1,0 +1,9 @@
+,value
+n_estimators,400.0
+learning_rate,0.013938871258669393
+num_leaves,32.0
+max_depth,5.0
+min_child_samples,74.0
+subsample,0.911342866965965
+colsample_bytree,0.9440542280264237
+reg_lambda,0.7146536827826305

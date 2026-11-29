@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Dataset files - never upload raw or processed datasets
+data/raw/*
+!data/raw/README.md
+
+data/interim/*
+data/processed/*
+
+# Generated model artifacts
+artifacts/
+
+# Generated logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Editor settings
+.vscode/
+.idea/

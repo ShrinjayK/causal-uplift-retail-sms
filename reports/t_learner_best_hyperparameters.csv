@@ -1,0 +1,3 @@
+model,best_cv_log_loss,n_estimators,learning_rate,num_leaves,max_depth,min_child_samples,subsample,colsample_bytree,reg_lambda,objective,subsample_freq,random_state,n_jobs,verbosity
+control,0.5492137831987516,545,0.010059495569108824,30,8,42,0.8745048233964886,0.7719009314968119,0.09298241825799367,binary,1,42,2,-1
+treatment,0.5391139929003175,415,0.01884738869664084,26,4,32,0.7913358946690455,0.9094729174748197,0.2379236559761443,binary,1,42,2,-1
