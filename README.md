@@ -31,7 +31,7 @@ The project uses the X5 RetailHero Uplift Modeling dataset.
 
 ### Obtain the data
 
-Download the dataset from the X5 RetailHero competition on Kaggle:
+Download the dataset from the X5 RetailHero competition on `ods.ai`:
 
 https://ods.ai/competitions/x5-retailhero-uplift-modeling/data
 
@@ -241,7 +241,7 @@ causal-uplift-retail-sms/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/ShrinjayK/causal-uplift-retail-sms
 cd causal-uplift-retail-sms
 ```
 
