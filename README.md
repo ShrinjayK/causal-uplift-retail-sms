@@ -306,6 +306,14 @@ A technical audit was completed covering:
 
 The audit confirmed consistency of the saved project artifacts and documented implementation. It does not establish causal model correctness beyond the randomized experiment and available validation-based evaluation.
 
+## License
+
+The code in this repository is released under the MIT License (see the LICENSE file).
+
+The X5 RetailHero dataset is not included in this repository and is not covered by this license. It is provided by X5 Retail Group via ODS.ai and is subject to the terms on the competition page: https://ods.ai/competitions/x5-retailhero-uplift-modeling
+
+To reproduce the results, download the dataset from the link above and place it in the `data/` folder.
+
 ---
 
 *This is an independent portfolio project using the X5 RetailHero dataset. It is not an official X5 Group product or deployment.*
